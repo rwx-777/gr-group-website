@@ -6,7 +6,7 @@ Diese Version basiert auf `GR_Group_Website_Vairrigation_Neu.zip`. Der eigenstä
 
 1. G&R Sentry – Netzwerkmonitoring und Cyberangriffserkennung
 2. Compliance Tracker – regulatorisches Monitoring
-3. Helios – KI-Arbeitsplatz
+3. KI-Vertriebsplattform – KI-gestützte Vertriebsautomatisierung
 4. Vairrigation – Smart Farming
 
 ## Änderungen
